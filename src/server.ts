@@ -24,6 +24,13 @@ const angularApp = new AngularNodeAppEngine();
  * ```
  */
 
+app.post('/api/login', (req, res) => {
+
+  return res.status(200).json({
+    message: 'login success'
+  })
+})
+
 /**
  * Serve static files from /browser
  */
